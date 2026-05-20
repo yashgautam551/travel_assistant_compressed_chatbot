@@ -1,0 +1,64 @@
+{
+  "trip": {
+    "destinations": [
+      "Bali",
+      "Switzerland",
+      "Tokyo"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "duration_days": 7,
+    "travelers": 1,
+    "trip_style": "budget",
+    "is_finalized": false
+  },
+  "preferences": {
+    "total_budget": {
+      "key": "total_budget",
+      "value": 3000.0,
+      "category": "finance",
+      "confidence": 1.0,
+      "turn_stated": 12,
+      "turn_updated": 12,
+      "is_active": true,
+      "source_text": "",
+      "importance": "critical"
+    },
+    "trip_style": {
+      "key": "trip_style",
+      "value": "budget",
+      "category": "style",
+      "confidence": 1.0,
+      "turn_stated": 12,
+      "turn_updated": 12,
+      "is_active": true,
+      "source_text": "I want to plan a 7 day trip to Tokyo, budget $3000, I am severely allergic to shellfish",
+      "importance": "high"
+    }
+  },
+  "total_budget": 3000.0,
+  "budget_entries": [],
+  "currency": "USD",
+  "critical_constraints": [
+    "SHELLFISH ALLERGY - Never recommend shellfish, seafood markets, or dishes containing shellfish"
+  ],
+  "invalidated_items": [
+    {
+      "type": "destinations",
+      "value": [],
+      "reason": "User indicated change of mind at turn 9"
+    },
+    {
+      "type": "destinations",
+      "value": [],
+      "reason": "User indicated change of mind at turn 10"
+    }
+  ],
+  "confirmed_bookings": [],
+  "open_questions": [],
+  "turn_count": 13,
+  "created_at": "2026-04-19T07:33:42.376703",
+  "last_updated": "2026-04-19T07:56:25.335620",
+  "facts_extracted": 3,
+  "facts_invalidated": 0
+}

@@ -1,0 +1,63 @@
+{
+  "trip": {
+    "destinations": [
+      "Delhi",
+      "Germany"
+    ],
+    "start_date": null,
+    "end_date": null,
+    "duration_days": 5,
+    "travelers": 1,
+    "trip_style": "budget",
+    "is_finalized": false
+  },
+  "preferences": {
+    "total_budget": {
+      "key": "total_budget",
+      "value": 50000.0,
+      "category": "finance",
+      "confidence": 1.0,
+      "turn_stated": 4,
+      "turn_updated": 5,
+      "is_active": true,
+      "source_text": "",
+      "importance": "critical"
+    },
+    "trip_style": {
+      "key": "trip_style",
+      "value": "budget",
+      "category": "style",
+      "confidence": 1.0,
+      "turn_stated": 4,
+      "turn_updated": 12,
+      "is_active": true,
+      "source_text": "no not 50,000 budget but the earlier money i tell you before this 50,000",
+      "importance": "high"
+    },
+    "preferred_currency": {
+      "key": "preferred_currency",
+      "value": "INR",
+      "category": "finance",
+      "confidence": 1.0,
+      "turn_stated": 4,
+      "turn_updated": 3,
+      "is_active": true,
+      "source_text": "",
+      "importance": "high"
+    }
+  },
+  "total_budget": 50000.0,
+  "budget_entries": [],
+  "currency": "USD",
+  "critical_constraints": [
+    "VEGETARIAN - No meat or fish dishes"
+  ],
+  "invalidated_items": [],
+  "confirmed_bookings": [],
+  "open_questions": [],
+  "turn_count": 4,
+  "created_at": "2026-04-20T23:30:11.399389",
+  "last_updated": "2026-04-22T00:03:03.373504",
+  "facts_extracted": 10,
+  "facts_invalidated": 0
+}
